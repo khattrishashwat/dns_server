@@ -10,6 +10,6 @@ export const PublicRoute = () => {
   return !token ? (
     <Outlet />
   ) : (
-    <Navigate to="/dns/dashboard"  />
+    <Navigate to="/dashboard"  />
   );
 };

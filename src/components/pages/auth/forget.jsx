@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { toast, ToastContainer } from "react-toastify";
-import httpClient from "../../utils/HttpClients";
+import httpClient from "../../utils/httpClients";
 
 function ForgotPassword() {
   const [email, setEmail] = useState("");
@@ -80,17 +80,20 @@ function ForgotPassword() {
                 <div className="authentication-card w-100">
                   <div className="authen-overlay-item w-100">
                     <div className="authen-head text-center">
-                      <h1 className="text-white fs-32 fw-bold mb-2">
-                        Welcome back to Webhosting
-                      </h1>
-                      <p className="text-light fw-normal">
-                        We prioritize your security. Verify your identity to safely regain access to your hosting dashboard.
-                      </p>
-                    </div>
+  <h1 className="text-white fs-32 fw-bold mb-2">
+    Welcome back to DNS Manager
+  </h1>
+
+  <p className="text-light fw-normal">
+    Your security is our top priority. Please verify your identity to securely
+    access your DNS dashboard and manage domain records with confidence.
+  </p>
+</div>
+
                     <div className="img-log">
                       <div className="testi-contain text-center">
                         <img
-                          src="/images/about-banner-img.png"
+                          src="https://webmobrilmedia.com/web-hosting/assets/images/webhosting.png"
                           width="100%"
                           alt="Authentication visual"
                         />

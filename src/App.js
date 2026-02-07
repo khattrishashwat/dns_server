@@ -1,18 +1,14 @@
-import './App.css';
-
-import { BrowserRouter } from "react-router-dom";
+import "./App.css";
 import { Suspense } from "react";
-import AppRoutes from "./routes/Index";
+import { RouterProvider } from "react-router-dom";
+import { router } from "./components/routes/router";
 import Loader from "./components/loader/loader";
-
 
 function App() {
   return (
-    <BrowserRouter>
-          <Suspense fallback={<Loader />}>
-            <AppRoutes />
-          </Suspense>
-    </BrowserRouter>
+    <Suspense fallback={<Loader />}>
+      <RouterProvider router={router} />
+    </Suspense>
   );
 }
 

@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { toast, ToastContainer } from "react-toastify";
 import 'react-toastify/dist/ReactToastify.css';
-import httpClient from "../../utils/HttpClients";
+import httpClient from "../../utils/httpClients";
 
 function OtpVerification() {
   const navigate = useNavigate();

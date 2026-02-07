@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import httpClient from "../../utils/HttpClients";
+import httpClient from "../../utils/httpClients";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEye, faEyeSlash } from "@fortawesome/free-solid-svg-icons";
 import { Formik, Form, Field, ErrorMessage } from "formik";
@@ -135,7 +135,7 @@ function Login() {
   };
 
   const handleForget = () => {
-    navigate("/forget");
+    navigate("/authentication/forget");
   };
 
   return (
@@ -170,14 +170,17 @@ function Login() {
                 <div className="authentication-card w-100">
                   <div className="authen-overlay-item w-100">
                     <div className="authen-head text-center">
-                      <h1 className="text-white fs-32 fw-bold mb-2">
-                        Welcome back to ERNET-Web Hosting
-                      </h1>
-                      <p className="text-light fw-normal text-light">
-                        ERNET India is offering web hosting services to various
-                        educational and research institutions across India.
-                      </p>
-                    </div>
+  <h1 className="text-white fs-32 fw-bold mb-2">
+    Welcome back to ERNET-DNS Manager
+  </h1>
+
+  <p className="text-light fw-normal">
+    Manage your domain name system (DNS) settings easily with ERNET-DNS Manager.
+    Configure records, monitor domain performance, and ensure secure connectivity
+    for your organization across India.
+  </p>
+</div>
+
                     <div className="img-log">
                       <div className="testi-contain text-center">
                         <img
