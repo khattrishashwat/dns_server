@@ -1065,6 +1065,7 @@ body {
   background-color: var(--bg-white);
   border-radius: var(--radius-lg);
   width: 90%;
+  display: block !important;
   max-width: 600px;
   max-height: 90vh;
   overflow-y: auto;
@@ -1072,6 +1073,13 @@ body {
   transform: translateY(20px);
   transition: transform var(--transition-normal);
 }
+.modal {
+    display: unset !important;
+    position: static !important;
+    inset: auto !important;
+    z-index: auto !important;
+}
+
 
 .modal-overlay.active .modal {
   transform: translateY(0);
@@ -1092,7 +1100,10 @@ body {
   color: var(--text-muted);
   cursor: pointer;
 }
-
+.confirmation-buttons {
+    display: flex;
+    gap: 29px;
+}
 .modal-body {
   padding: var(--space-5);
 }
@@ -1570,10 +1581,7 @@ a.dropdown-toggle.btn.btn-white.d-inline-flex.align-items-center img {
     font-size: 14px;
 	word-break: break-word;
 }
-.modal {
-    /* background-color: #0000008a; */
-    /* opacity: 0.1; */
-}
+
 .tab-content.custom-accordion-items {
     padding-top: 0;
 }

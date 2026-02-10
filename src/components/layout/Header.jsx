@@ -43,7 +43,7 @@ function Header() {
         switch(location.pathname) {
             case '/dashboard':
             case '/':
-                alert('Add New Domain functionality would open here')
+                // alert('Add New Domain functionality would open here')
                 break
             case '/dns':
                 // Trigger the modal in DNSManager component
@@ -56,7 +56,7 @@ function Header() {
                 window.dispatchEvent(zoneEvent)
                 break
             default:
-                alert('Add New Domain functionality would open here')
+                // alert('Add New Domain functionality would open here')
         }
     }
 
@@ -117,7 +117,7 @@ function Header() {
                 </h1>
             
             </div>
-            <div className="header-right">
+            {/* <div className="header-right">
                 <div className="search-container">
                     <input
                         type="text"
@@ -147,7 +147,7 @@ function Header() {
                     <i className="fas fa-plus"></i>
                     <span>{headerButtonText}</span>
                 </button>
-            </div>
+            </div> */}
         </header>
     )
 }
